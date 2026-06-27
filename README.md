@@ -166,7 +166,7 @@ gesture-subway-surfers/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/gesture-subway-surfers.git
+git clone https://github.com/debosmitaroy1729/gesture-subway-surfers.git
 cd gesture-subway-surfers
 ```
 
